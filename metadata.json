@@ -1,0 +1,6 @@
+{
+  "name": "MusicVault",
+  "description": "Universal playlist manager, authorized open-catalog track matcher, and audio quality download studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
